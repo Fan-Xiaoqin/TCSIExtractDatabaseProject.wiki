@@ -1,0 +1,231 @@
+== Database Options Analysis ==
+
+{|
+
+!Database
+!Pros
+!Cons
+!Project Compatibility
+!Security Level
+!Forecasting Suitability
+!Decision
+
+|-
+|SQLite
+|
+* Easy setup & deployment
+* No server required
+* Excellent R integration (RSQLite)
+* Perfect for prototyping
+* Zero configuration
+* Small footprint
+|
+* Limited concurrent users
+* Minimal security features
+* No user roles/permissions
+* File-based vulnerabilities
+* Limited scalability
+|
+'''Development Only'''
+* Good for initial prototyping
+* Matches incremental updates
+* Easy CSV/Excel import testing
+|
+'''Low'''
+* No access control
+* File-level security only
+* Not suitable for confidential data
+|
+'''Limited'''
+* Basic time-series storage
+* Single-user analytics only
+* No concurrent model training
+|
+'''REJECT for Production'''<br>
+Use only for development/testing with synthetic data
+|-
+
+|-
+|PostgreSQL
+|
+* Enterprise-grade security
+* Excellent time-series support
+* Strong R integration (RPostgres)
+* ACID compliance
+* Advanced indexing
+* JSON support for model metadata
+* University standard
+* Open source
+|
+* Requires server setup
+* More complex administration
+* Learning curve for advanced features
+|
+'''Excellent Match'''
+-Supports all core requirements
+-Handles incremental updates perfectly
+-Great "wide table" performance
+-Seamless RStudio integration
+|
+'''High'''
+* Row-level security
+* User roles & permissions
+* Encryption at rest/transit
+* Audit logging
+* GDPR compliant
+|
+'''Excellent'''
+* Advanced time-series functions
+* Concurrent analysis support
+* Efficient large dataset handling
+* Model metadata storage
+|
+'''RECOMMENDED'''<br>
+Primary choice for production system
+|-
+
+|-
+|MySQL/MariaDB
+|
+* Popular & well-documented
+* Good R support (RMySQL/RMariaDB)
+* Reliable performance
+* Large community
+* Web application friendly
+|
+* Less advanced analytics features
+* Limited JSON support
+* Weaker time-series capabilities
+* Less suitable for complex queries
+|
+'''Good'''
+* Supports basic requirements
+* Handles monthly updates
+* Standard R integration
+|
+'''Moderate'''
+* Basic user management
+* SSL (Secure Sockets Layer) support
+* Less granular security than PostgreSQL
+|
+'''Moderate'''
+* Basic time-series support
+* Limited advanced analytics features
+* Adequate for simple forecasting
+|
+'''ALTERNATIVE'''<br>
+Acceptable but not optimal for forecasting requirements
+|-
+
+|-
+|SQL Server
+|
+* Enterprise security features
+* Strong Windows integration
+* Advanced analytics tools
+* Good R integration (via ODBC)
+* Robust backup/recovery
+|
+* Not free for production use
+* Expensive licensing
+* Windows-centric
+* More complex setup
+* Resource intensive
+|
+'''Very Good'''
+* Handles all requirements
+* Enterprise-grade reliability
+* Good university IT integration
+|
+'''High'''
+* Advanced security features
+* Comprehensive audit trails
+* Enterprise compliance
+|
+'''Very Good'''
+* Built-in analytics services
+* Advanced time-series support
+* ML Services integration
+|
+'''REJECT'''<br>
+Due to paid production usage
+|-
+
+|-
+|Oracle
+|
+* Maximum enterprise features
+* Excellent performance
+* Advanced analytics
+* Comprehensive security
+|
+* Very expensive
+* Complex administration
+* Overkill for project scope
+* Steep learning curve
+|
+'''Overkill'''
+* Far exceeds project needs
+* Complex for student project
+* High maintenance overhead
+|
+'''Maximum'''
+* Most comprehensive security
+* Enterprise-grade features
+|
+'''Excellent'''
+* Advanced analytics built-in
+* Superior performance
+* ML algorithms included
+|
+'''REJECT'''<br>
+Too complex and expensive for project scope
+|-
+
+|-
+|Cloud Options(AWS RDS, Azure, GCP)
+|
+* Managed service
+* Automatic backups
+* Scalability
+* Security managed by provider
+|
+* Data sovereignty concerns
+* Ongoing costs
+* University approval required
+* Internet dependency
+|
+'''Depends on Policy'''
+* Technical fit is good
+* May violate data residency rules
+* Requires university approval
+|
+'''Provider Dependent'''
+* Can be very secure
+* Data location concerns
+* Compliance complexity
+|
+'''Excellent'''
+* Cloud-native analytics
+* Managed ML services
+* Auto-scaling capabilities
+|
+'''REJECT'''<br>
+Due to data confidentiality
+|-
+
+|}
+
+
+== Final Recommendations ==
+
+Primary Recommendation: '''PostgreSQL'''
+
+* Best overall fit for confidential student data with forecasting requirements and R integration
+* Security: Enterprise-grade with granular access control
+* Performance: Excellent for time-series analysis and large datasets
+* R Integration: Seamless with RPostgres and DBI
+* Cost: Open source, no licensing fees
+* Future-proof: Handles current and future analytics needs
+
+This analysis aligns with our project's core requirements: confidential data handling, R integration, incremental updates, and performance forecasting capabilities.
