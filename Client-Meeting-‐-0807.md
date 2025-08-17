@@ -32,7 +32,7 @@ Additionally, could you explain what the Invalidated_Flag field in the SA-HELP t
 
  
 
-3. HEP vs Undetermined Student Data 
+### 3. HEP vs Undetermined Student Data 
 
 We noticed duplicate sets of tables for two states: 
  
@@ -61,7 +61,7 @@ For these three undetermined tables, Ziang didn’t think they are important and
 
  
 
-4. HEP_Units-AOUs Table 
+### 4. HEP_Units-AOUs Table
 
 The HEP_units-AOUs table seems to include both Unit Enrolment (UE) details and Academic Organisational Unit (AOU) details. 
  
@@ -102,7 +102,7 @@ Regarding the timestamp, do we have to add a timestamp column for each of the ta
 
 In this moment, we may just need the timestamp for the AOU table and the students table, because once the students update for the citizenship, they may apply for the different type of the students loan. So it would be good for us to find out the particular time of the updating.   
 
-5. Basis for Admission vs Course Admission 
+### 5. Basis for Admission vs Course Admission 
 
 When reviewing the Basis for Admission and Course Admission tables, we noticed that, except for UID17_BasisForAdmissionResKey and E327_BasisForAdmissionCode, all other fields in Basis for Admission also appear in Course Admission. 
  
@@ -118,7 +118,7 @@ Can a student’s admission involve multiple eligibility factors?
 
 Yes, in the course admission there may have the multi record for the same students like they may enroll in the bachelor degree. So there will be one record for the students enrolled in the bachelor degree and once they continue the academic in the UW. There we have one more record for the bachelor or for the master degree or the PhD degree. 
 
-6. Provider Information 
+### 6. Provider Information 
 
 We noticed that there is no Provider table. Is this because the only provider in this project is UWA? 
 Yes, the the provider code will be 1055 
@@ -164,7 +164,7 @@ UE is unit enrollment, which is more of a class you attend. AOU reflects an acad
 
  
 
-7. Field Clarifications 
+### 7. Field Clarifications 
 
 E313_StudentIdentificationCode – Is this the student ID assigned by the university? 
 
@@ -184,7 +184,7 @@ How to define HDR students?
  Students whose courseType’s value is 02 or 03 
  
 
-8. Database Structure 
+### 8. Database Structure 
 
 Should we structure the database exactly as the TCSI database? 
 
@@ -194,7 +194,7 @@ Do we need to keep the element code in the field name or just keep the field nam
 
  
 
-9. Involved programming language 
+### 9. Involved programming language 
 
 We seem to  
 
