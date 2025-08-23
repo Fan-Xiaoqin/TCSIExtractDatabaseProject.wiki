@@ -1,0 +1,152 @@
+== Bundler Comparison ==
+
+{|
+
+!Language
+!Bundler
+!Dependencies
+
+|-
+|C++
+|Static-link
+|Merged into one executable
+|-
+
+|-
+|C++
+|Dynamic-link
+|Compiled into multiple DLLs
+|-
+
+|-
+|Java/Kotlin
+|Zip
+|Pack compiled artifacts in one JAR
+|-
+
+|-
+|Dart
+|Flutter
+|Pack compiled artifacts in one executable
+|-
+
+|-
+|Python
+|N/A
+|Should be installed before running
+|-
+
+|-
+|Python
+|PyInstaller
+|Bundled with runtime into one executable
+|-
+
+|}
+
+== Framework Comparison ==
+
+{|
+
+!Language
+!Framework
+!Platform
+!Size
+!Example
+!Pros
+!Cons
+
+|-
+|C++
+|Qt
+|Desktop
+|~40M <ref>https://forum.qt.io/topic/139331/qt-application-size-optimization</ref>
+|https://github.com/mpc-qt/mpc-qt
+|
+* Industry best practice
+* Comprehensive libraries
+|
+* Large package size
+* Large code base
+|-
+
+|-
+|C++
+|FLTK
+|Desktop
+|~100KB <ref>https://en.wikipedia.org/wiki/FLTK</ref>
+|https://github.com/Rangi42/tilemap-studio
+|
+* Lightweight
+|
+* Limited widgets
+|-
+
+|-
+|C++
+|imgui
+|Desktop
+|~1MB <ref>https://github.com/aiekick/ImGuiFileDialog/releases/tag/v0.6.7</ref>
+|https://github.com/aiekick/ImGuiFileDialog
+|
+* Lightweight
+* Declarative UI
+|
+* Limited layout features
+|-
+
+|-
+|Python
+|Tkinter
+|Desktop Mobile
+|0MB
+|https://github.com/degoldschmidt/python-tkinter-examples
+|
+* Built-in library
+|
+* Old-fashioned look and feel
+* Old-fashioned technique
+|-
+
+|-
+|Java
+|Swing
+|Desktop
+|0MB
+|https://github.com/java-decompiler/jd-gui
+|
+* Built-in library
+|
+* Old-fashioned look and feel
+* Old-fashioned technique
+|-
+
+|-
+|Kotlin
+|Compose Multiplatform
+|Desktop Mobile
+|~100MB<ref>https://slack-chats.kotlinlang.org/t/16187082/how-can-be-reduced-the-resulte-compose-application-size-i-tr</ref>
+|https://github.com/alexjlockwood/compose-multiplatform-2048
+|
+* Declarative UI
+* Live preview
+|
+* First stable was released in 2021
+|-
+
+|-
+|Dart
+|Flutter
+|Desktop Mobile
+|~8MB<ref>https://stackoverflow.com/questions/49064969/flutter-apps-are-too-big-in-size</ref>
+|https://github.com/angjelkom/flutter_2048
+|
+* Declarative UI
+* Live preview
+|
+|-
+
+|}
+
+== References ==
+<references />
